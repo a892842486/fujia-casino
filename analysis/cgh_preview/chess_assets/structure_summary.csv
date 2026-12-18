@@ -1,0 +1,4 @@
+﻿"Group","NdxBytes","PicBytes","RecordCount","InRange","BoundaryMatches","RecordBoundaryCount","SignatureCounts","RawPixelLengthCandidateRecords"
+"Chess","128","505926","32","True","32","32","unknown/custom:32","0"
+"Chess2","128","505926","32","True","32","32","unknown/custom:32","0"
+"Chess3","128","139968","32","True","32","32","unknown/custom:32","0"

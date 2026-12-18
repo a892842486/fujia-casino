@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20130e">
+  <title>富甲天下3・骰子賭場</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="title-mark"><span class="title-seal">富</span><div><h1>骰子賭場</h1><p>富甲天下參・閒來一局</p></div></div>
+    <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true"><span class="sound-icon">♫</span><span>音效開</span></button>
+  </header>
+
+  <main class="game-layout">
+    <section class="table-frame" aria-label="骰子賭場桌面">
+      <div class="table-stage" id="table-stage">
+        <img class="table-art" src="assets/Dicemainpg.png" alt="富甲天下3骰子賭場原始桌面">
+        <div class="stage-purse"><span>主公銀兩</span><strong id="stage-balance">10,000</strong></div>
+        <div class="stage-round"><span id="stage-state">下注中</span><strong id="stage-rounds">剩餘 3 局</strong></div>
+        <div class="bowls" id="bowls" aria-label="三個骰碗">
+          <div class="bowl-slot" data-position="left"><img class="bowl" src="assets/bowl.png" alt="左碗"></div>
+          <div class="bowl-slot" data-position="center"><img class="bowl" src="assets/bowl.png" alt="中碗"></div>
+          <div class="bowl-slot" data-position="right"><img class="bowl" src="assets/bowl.png" alt="右碗"></div>
+        </div>
+        <div class="dice-area" id="dice-area" aria-live="polite"><div class="die" id="die" aria-label="尚未擲骰"></div></div>
+        <div class="bet-zones" id="bet-zones" aria-label="直接點選桌面圖案下注"></div>
+        <div class="stage-banner" id="stage-banner" aria-live="polite"></div>
+        <div class="stage-controls" aria-label="賭局操作">
+          <button class="table-button" id="deal-button" type="button" aria-label="下好離手"><img src="assets/ui/button-confirm.png" alt=""></button>
+          <button class="table-button" id="clear-bets" type="button" aria-label="撤回押注"><img src="assets/ui/button-clear.png" alt=""></button>
+          <button class="table-button" id="leave-button" type="button" aria-label="走為上策"><img src="assets/ui/button-leave.png" alt=""></button>
+        </div>
+      </div>
+      <div class="stage-caption"><span>富甲天下3・骰子賭場</span></div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
+
+
+
+
